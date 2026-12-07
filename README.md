@@ -165,7 +165,7 @@ No template, starter kit or pre-existing application was used.
 
 ## Demo
 
-Demo video: _link to be added after recording_ (under 3 minutes).
+[Watch the 42-second demo on X](https://x.com/cryptonator1111/status/2129857474656354686) — a captioned walkthrough of the dashboard, tier filter, search and the onchain concentration signal. The same file is included as [docs/demo.mp4](docs/demo.mp4).
 
 ## License
 
