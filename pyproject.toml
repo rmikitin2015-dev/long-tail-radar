@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "long-tail-radar"
+version = "0.1.0"
+description = "Liquidity-quality radar for long-tail Solana tokens, powered by CoinGecko API and Solana RPC"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ruslan Mykytyn" }]
+keywords = ["solana", "coingecko", "analytics", "defi", "hackathon"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+long-tail-radar = "longtail.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["longtail*"]
