@@ -170,3 +170,7 @@ No template, starter kit or pre-existing application was used.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+**Need this for your own data?** I build Python scrapers, Telegram bots and automated HTML/CSV reports as fixed-price projects — see [my Fiverr gig](https://www.fiverr.com/u_38c4531970ad/build-a-python-scraper-telegram-bot-or-automated-report) or write to r.mikitin2015@gmail.com.
